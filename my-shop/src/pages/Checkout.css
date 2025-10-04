@@ -1,0 +1,406 @@
+/* ===== Breadcrumb ===== */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 8%;
+  background-color: #F9F1E7;
+  font-size: 16px;
+  color: #9F9F9F;
+}
+
+.breadcrumb .separator {
+  color: #9F9F9F;
+}
+
+.breadcrumb .current {
+  color: #000;
+  font-weight: 500;
+}
+
+/* ===== Container principal ===== */
+.checkout-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 8%;
+}
+
+/* ===== Header ===== */
+.checkout-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.checkout-header h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #000;
+  margin: 0 0 10px 0;
+}
+
+.checkout-header p {
+  font-size: 18px;
+  color: #666;
+  margin: 0;
+}
+
+/* ===== Formulaire ===== */
+.checkout-form {
+  width: 100%;
+}
+
+.checkout-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+/* ===== Section du formulaire ===== */
+.checkout-form-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-section {
+  margin-bottom: 40px;
+}
+
+.form-section:last-child {
+  margin-bottom: 0;
+}
+
+.form-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #000;
+  margin: 0 0 25px 0;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+/* ===== Groupes de formulaire ===== */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-row.three-columns {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #B88E2F;
+  box-shadow: 0 0 0 3px rgba(184, 142, 47, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #999;
+}
+
+/* ===== Checkboxes ===== */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #B88E2F;
+}
+
+.checkbox-group label {
+  font-size: 16px;
+  color: #000;
+  cursor: pointer;
+}
+
+/* ===== Méthodes de paiement ===== */
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment-option:hover {
+  border-color: #B88E2F;
+  background: #f9f9f9;
+}
+
+.payment-option input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #B88E2F;
+}
+
+.payment-option input[type="radio"]:checked + label {
+  color: #B88E2F;
+  font-weight: 600;
+}
+
+.payment-option label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  color: #000;
+  cursor: pointer;
+  margin: 0;
+}
+
+.payment-icon {
+  font-size: 24px;
+}
+
+/* ===== Détails de carte ===== */
+.card-details {
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+/* ===== Résumé de commande ===== */
+.order-summary {
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.summary-card {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #000;
+  margin: 0 0 25px 0;
+  text-align: center;
+}
+
+/* ===== Articles de commande ===== */
+.order-items {
+  margin-bottom: 25px;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.order-item .item-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.order-item .item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.order-item .item-details {
+  flex: 1;
+}
+
+.order-item .item-details h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+  margin: 0 0 5px 0;
+}
+
+.order-item .item-details p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.order-item .item-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #B88E2F;
+}
+
+/* ===== Totaux ===== */
+.summary-totals {
+  border-top: 2px solid #f0f0f0;
+  padding-top: 20px;
+  margin-bottom: 25px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  font-size: 16px;
+}
+
+.summary-row.total {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000;
+  border-top: 2px solid #B88E2F;
+  margin-top: 15px;
+  padding-top: 15px;
+}
+
+/* ===== Bouton de commande ===== */
+.btn-place-order {
+  width: 100%;
+  background: #B88E2F;
+  color: white;
+  border: none;
+  padding: 18px 25px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-place-order:hover {
+  background: #9a7426;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(184, 142, 47, 0.3);
+}
+
+.btn-place-order:active {
+  transform: translateY(0);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 1024px) {
+  .checkout-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .order-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .checkout-container {
+    padding: 20px 4%;
+  }
+  
+  .checkout-header h1 {
+    font-size: 36px;
+  }
+  
+  .checkout-form-section,
+  .summary-card {
+    padding: 20px;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .form-row.three-columns {
+    grid-template-columns: 1fr;
+  }
+  
+  .payment-methods {
+    gap: 10px;
+  }
+  
+  .payment-option {
+    padding: 12px;
+  }
+  
+  .order-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  
+  .order-item .item-image {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .checkout-header h1 {
+    font-size: 28px;
+  }
+  
+  .checkout-header p {
+    font-size: 16px;
+  }
+  
+  .form-section h2 {
+    font-size: 20px;
+  }
+  
+  .form-group input,
+  .form-group select {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+  
+  .btn-place-order {
+    padding: 15px 20px;
+    font-size: 16px;
+  }
+}

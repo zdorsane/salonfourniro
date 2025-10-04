@@ -1,0 +1,866 @@
+/* ========================= */
+/* ===== HERO SECTION ====== */
+/* ========================= */
+.heroContainer {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.videoBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  opacity: 1;
+}
+
+.overlayBox {
+  position: absolute;
+  top: 50%;
+  right: 40px;
+  transform: translateY(-50%);
+  background-color: rgba(255, 231, 201, 0.95);
+  padding: 40px;
+  max-width: 480px;
+  border-radius: 8px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.newArrival {
+  font-size: 0.875rem;
+  color: #b88e2f;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.625rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #b88e2f;
+  margin-bottom: 1.25rem;
+  line-height: 1.3;
+}
+
+.description {
+  font-size: 1.125rem; /* plus grande */
+  color: #4a4a4a; /* gris doux, moins brut */
+  margin-bottom: 1.5rem;
+  font-family: 'Playfair Display', serif; /* typo élégante */
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+  font-weight: 400;
+  max-width: 600px;
+}
+
+
+.buyNow {
+  background-color: #b88e2f;
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.buyNow:hover {
+  background-color: #a67820;
+}
+
+/* =============================== */
+/* ===== BROWSE THE RANGE ======== */
+/* =============================== */
+.browseSection {
+  text-align: center;
+  padding: 80px 0;
+  background-color: #fcfcfc;
+}
+
+.browseTitle {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.browseSubtitle {
+  font-size: 16px;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+.browseGrid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.browseItem {
+  flex: 0 1 360px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.browseImage {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.browseItem:hover .browseImage {
+  transform: scale(1.05);
+}
+
+.browseLabel {
+  padding: 15px 0;
+  font-size: 20px;
+  font-weight: 500;
+  color: #0f0f0f;
+  text-align: center;
+  cursor: pointer;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+.browseLabel:hover {
+  color: #d19f2b;
+  text-shadow: 0 2px 8px rgba(184, 142, 47, 0.15);
+}
+
+/* ============================= */
+/* ===== OUR PRODUCTS ========== */
+/* ============================= */
+.productsSection {
+  padding: 80px 0;
+  background-color: #fff;
+  text-align: center;
+}
+
+.productsTitle {
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #000;
+}
+
+.productsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.productCard {
+  width: 285px;
+  height: 446px;
+  background-color: #f4f4f4;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+}
+
+.productImageWrapper {
+  position: relative;
+  height: 60%;
+  overflow: hidden;
+}
+
+.productImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: opacity 0.5s ease;
+}
+
+.hoverImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  z-index: 2;
+}
+.productImageWrapper:hover .hoverImage {
+  opacity: 1;
+}
+
+.productTag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  color: white;
+  font-weight: 500;
+}
+.productTag.new {
+  background-color: #2ec1ac;
+}
+.productTag.discount {
+  background-color: #e97171;
+}
+
+.productInfo {
+  padding: 15px;
+  text-align: left;
+  height: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.productName {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.productDesc {
+  font-size: 14px;
+  color: #898989;
+  margin-bottom: 8px;
+}
+
+.productPrices {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+.oldPrice {
+  font-size: 14px;
+  color: #b0b0b0;
+  text-decoration: line-through;
+}
+
+.shopNowWrapper {
+  margin-top: 40px;
+}
+
+.shopNowBtn {
+  background-color: transparent;
+  color: #b88e2f;
+  border: 1px solid #b88e2f;
+  padding: 12px 40px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.shopNowBtn:hover {
+  background-color: #b88e2f;
+  color: white;
+}
+
+/* ===== Boutons d'action sur les produits ===== */
+.productActions {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 5;
+}
+
+.productCard:hover .productActions {
+  opacity: 1;
+}
+
+.actionBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.actionBtn:hover {
+  background: white;
+  transform: scale(1.1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.favoriteBtn.active {
+  background: #e97171;
+  color: white;
+}
+
+.favoriteBtn.active:hover {
+  background: #d63031;
+}
+
+.cartBtn:hover {
+  background: #B88E2F;
+  color: white;
+}
+
+.compareBtn:hover {
+  background: #4CAF50;
+  color: white;
+}
+
+.shareBtn:hover {
+  background: #2196F3;
+  color: white;
+}
+
+/* ============================= */
+/* ===== ROOMS SECTION ========= */
+/* ============================= */
+.roomsSection {
+  padding: 80px 8%;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  min-height: 600px;
+}
+
+.roomsContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.roomsText {
+  padding: 20px 0;
+}
+
+.roomsText h2 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.roomsText p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  max-width: 400px;
+}
+
+.exploreBtn {
+  background: #B88E2F;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.exploreBtn:hover {
+  background: #9a7426;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(184, 142, 47, 0.3);
+}
+
+/* === GALLERY === */
+.roomsGallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  height: 500px;
+}
+
+/* Grande image */
+.largeCard {
+  grid-row: span 2;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.largeCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.largeCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.largeCard:hover img {
+  transform: scale(1.05);
+}
+
+/* Colonne droite */
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Petites images */
+.smallImages {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+}
+
+.smallCard {
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex: 1;
+}
+
+.smallCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.smallCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.smallCard:hover img {
+  transform: scale(1.05);
+}
+
+/* Overlay pour toutes les cartes */
+.roomOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+  padding: 30px 20px 20px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.roomCard:hover .roomOverlay {
+  opacity: 1;
+}
+
+.roomInfo {
+  color: white;
+}
+
+.roomNumber {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.roomTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.arrow {
+  font-size: 18px;
+  color: #B88E2F;
+  transition: transform 0.3s ease;
+}
+
+.roomCard:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* Navigation */
+.roomsNavigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.dots {
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: #ddd;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background: #B88E2F;
+  transform: scale(1.2);
+}
+
+.dot:hover {
+  background: #B88E2F;
+}
+
+.nextArrow {
+  background: #B88E2F;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nextArrow:hover {
+  background: #9a7426;
+  transform: scale(1.1);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 1024px) {
+  .roomsContainer {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .roomsGallery {
+    height: 400px;
+  }
+  
+  .roomsText h2 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .roomsSection {
+    padding: 60px 4%;
+  }
+  
+  .roomsGallery {
+    grid-template-columns: 1fr;
+    height: auto;
+    gap: 15px;
+  }
+  
+  .largeCard {
+    grid-row: span 1;
+    height: 300px;
+  }
+  
+  .smallImages {
+    flex-direction: row;
+  }
+  
+  .smallCard {
+    height: 150px;
+  }
+  
+  .roomsText h2 {
+    font-size: 28px;
+  }
+  
+  .roomsText p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .roomsText h2 {
+    font-size: 24px;
+  }
+  
+  .exploreBtn {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+  
+  .roomTitle {
+    font-size: 16px;
+  }
+  
+  .roomNumber {
+    font-size: 12px;
+  }
+}
+/* ============================= */
+/* ===== FUNIRO SECTION ======== */
+/* ============================= */
+.funiroSection {
+  position: relative;
+  width: 100%;
+  background: #fff;
+  padding: 100px 0 ; 
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 120px; /* marge inférieure pour aérer */
+  overflow: hidden;
+}
+
+.funiroTitle {
+  font-size: 40px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 60px; /* réduit l’espace sous le titre */
+  line-height: 1.4;
+}
+
+.funiroGallery {
+  position: relative;
+  width: 100%;
+  min-height: 700px; /* ou auto si tu veux que ce soit fluide */
+  margin: 0 auto;
+}
+
+
+/* Images */
+.funiroImg {
+  position: absolute;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+.funiroImg:hover {
+  transform: scale(1.05);
+}
+
+/* === Placement personnalisé (selon tes mesures) === */
+.f1 {
+  width: 274px;
+  height: 382px;
+  top: 0;
+  left: -196px;
+}
+
+.f2 {
+  width: 451px;
+  height: 312px;
+  top: 70px;
+  left: 94px;
+}
+
+.f3 {
+  width: 295px;
+  height: 392px;
+  top: 156px;
+  left: 561px;
+}
+
+.f4 {
+  width: 290px;
+  height: 348px;
+  top: 99px;
+  left: 872px;
+}
+
+.f5 {
+  width: 425px;
+  height: 433px;
+  top: 14px;
+  left: 1200px; /* corrige la valeur incohérente "3573px" */
+}
+
+.f6 {
+  width: 381px;
+  height: 323px;
+  top: 400px;
+  left: -196px;
+}
+
+.f7 {
+  width: 344px;
+  height: 242px;
+  top: 400px;
+  left: 201px;
+}
+
+.f8 {
+  width: 178px;
+  height: 242px;
+  top: 465px;
+  left: 872px;
+}
+
+.f9 {
+  width: 258px;
+  height: 196px;
+  top: 465px;
+  left: 1066px;
+}
+
+
+/* ============================= */
+/* ===== FOOTER SECTION ======== */
+/* ============================= */
+.footer {
+  background-color: #fcfcfc;
+  padding: 60px 40px 20px;
+  font-family: 'Poppins', sans-serif;
+  
+}
+
+.footerContent {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footerSection {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footerLogo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.footerText {
+  color: #9f9f9f;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footerHeading {
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #000;
+}
+
+.footerList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footerList li {
+  margin-bottom: 10px;
+  color: #9f9f9f;
+  font-size: 14px;
+  cursor: pointer;
+}
+.footerList li:hover {
+  color: #000;
+}
+
+.newsletter {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 10px;
+}
+.newsletterInput {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+.newsletterButton {
+  background-color: #b88e2f;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.newsletterButton:hover {
+  background-color: #a27820;
+}
+
+.footerBottom {
+  margin-top: 40px;
+  padding-top: 20px;
+  text-align: center;
+  border-top: 1px solid #ccc;
+  color: #c0b7b7;
+  font-size: 13px;
+}
+
+/* ============================= */
+/* ===== RESPONSIVE RULES ====== */
+/* ============================= */
+@media (max-width: 768px) {
+  /* Hero */
+  .overlayBox {
+    position: static;
+    transform: none;
+    margin: 2rem auto;
+    width: 90%;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+
+  /* Browse */
+  .browseItem {
+    width: 80%;
+  }
+
+  /* Rooms */
+  .roomsSection {
+    flex-direction: column;
+    text-align: center;
+  }
+  .roomsGallery {
+    flex-direction: column;
+  }
+
+  /* Footer */
+  .footerContent {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .newsletter {
+    flex-direction: column;
+  }
+  .newsletterInput,
+  .newsletterButton {
+    width: 100%;
+  }
+}
